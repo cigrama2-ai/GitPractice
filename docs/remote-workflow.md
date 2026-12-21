@@ -8,3 +8,7 @@ Remote workflows help teams work together.
 ## Example Commands
 git push origin main
 git pull origin main
+
+## Example Commands
+git push origin main
+git pull origin main
